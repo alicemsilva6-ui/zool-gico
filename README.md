@@ -1,2 +1,2 @@
-# zool-gico
+# zoo
 Atividade sobre o bootstrap
